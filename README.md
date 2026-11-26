@@ -1,6 +1,6 @@
 # 🇻🇪 Super Mario Veneko (Mundo 1-1)
 
-Juego de plataformas 2D estilo **Super Mario Bros (NES 1985)** para navegador, ambientado con temática venezolana y renderizado íntegramente en **pixel-art de 8 bits** mediante HTML5 Canvas (sin dependencias externas ni sonidos/música).
+Juego de plataformas 2D estilo **Super Mario Bros para navegador, ambientado con temática venezolana y renderizado íntegramente en **pixel-art de 8 bits** mediante HTML.
 
 ---
 
